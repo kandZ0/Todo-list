@@ -1,0 +1,60 @@
+body{
+  font-family: Arial;
+  background: #f4f4f4;
+  padding: 40px;
+}
+
+#app{
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1{
+  text-align: center;
+}
+
+.add-task{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.add-task-button {
+  background-color: green;
+  color: wheat;
+}
+
+.delete-task{
+  background-color: red;
+  color: wheat;
+}
+
+input{
+  flex: 1;
+  padding: 8px;
+}
+
+button{
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+ul{
+  list-style: none;
+  padding: 0;
+}
+
+li{
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.done{
+  text-decoration: line-through;
+  color: gray;
+}
